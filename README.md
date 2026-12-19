@@ -22,7 +22,7 @@ Execute below commands in given sequence.
 15. python app.py
 16. python part_e_queue.py
 
-## Part A — Ingest, validate and clean.
+## Part A - Ingest, validate and clean.
 
 ## A-1 Ticket ingestion and audit
 
@@ -46,7 +46,7 @@ Plan specific median was selected because the monthly charge was varying by plan
 
 Global mean could be prefered when the plan inforamation is unavailable,
 
-## Part B — Relational DB and SQL
+## Part B - Relational DB and SQL
 
 ## B-1 Engine choice and UNION vs UNION ALL
 
@@ -62,7 +62,7 @@ UNION ALL returned 1501 records and UNION returned 1261 distinct records. That g
 - Missing name: Subscriber record without name was present.
 - Orphaned ticket: Ticket was assigned to a non existing subscriber.
 
-## Part C — Statistical evidence
+## Part C - Statistical evidence
 
 ## C-1 Five tests
 
